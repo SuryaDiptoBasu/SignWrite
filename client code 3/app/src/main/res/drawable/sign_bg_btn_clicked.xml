@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <corners android:radius="@dimen/sign_tool_icon_height"/>
+            <solid android:color="@color/sign_bg"/>
+        </shape>
+    </item>
+    <!-- 其实就是clicked的状态，白色的话应该是显示原色，就是点击时产生一个灰框-->
+    <item android:state_pressed="false">
+        <shape>
+            <corners android:radius="@dimen/sign_tool_icon_height"/>
+            <solid android:color="@color/white"/>
+        </shape>
+    </item>
+
+</selector>

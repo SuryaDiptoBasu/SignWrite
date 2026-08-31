@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/white"/> <!-- 设置透明背景色 -->
+
+<!--    <stroke android:width="2px" android:color="#000000"/>  &lt;!&ndash; 设置一个黑色边框 &ndash;&gt;-->
+    <corners
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="20dp"
+        android:topLeftRadius="0dp"
+        android:topRightRadius="20dp" /><!-- 四个圆角 -->
+    <padding
+        android:bottom="0dp"
+        android:left="0dp"
+        android:top="0dp"
+        android:right="0dp" /> <!-- 设置一下下边距，空间大一点 -->
+
+</shape>

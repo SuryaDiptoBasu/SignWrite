@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.data.sign.activity.StartImitateActivity">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button
+            android:id="@+id/btn_get_imitated"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:text="Get Imitated Name\nঅনুকরণীয় নাম পান"
+            android:onClick="onGetImitated"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal" />
+
+        <EditText
+            android:id="@+id/ed_current_imitated_user_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Please input the imitated's name"
+            android:textSize="20dp"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="@+id/ed_current_imitated_user_date"
+            android:layout_gravity="center_horizontal" />
+
+        <EditText
+            android:id="@+id/ed_current_imitated_user_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Please input the imitated's date"
+            android:textSize="20dp"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="@+id/btn_beginimitating"
+            android:layout_gravity="center_horizontal" />
+
+        <Button
+            android:id="@+id/btn_beginimitating"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:text="Continue\nচালান"
+            android:onClick="onSignContinue"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

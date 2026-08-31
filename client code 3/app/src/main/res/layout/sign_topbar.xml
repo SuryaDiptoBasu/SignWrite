@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:background="@color/sign_topbar_bg">
+
+<!--    <ImageView-->
+<!--        android:id="@+id/logo"-->
+<!--        android:layout_width="20dp"-->
+<!--        android:layout_height="20dp"-->
+<!--        android:layout_centerVertical="true"-->
+<!--        android:src="@drawable/logo" />-->
+
+<!--    <com.data.sign.views.RoundedTextView-->
+<!--        android:id="@+id/tv_progress"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_centerInParent="true"-->
+<!--        android:layout_centerVertical="true"-->
+<!--        android:textColor="@android:color/white"-->
+<!--        android:textSize="@dimen/sign_topbar_text_size"-->
+<!--        app:round_size="10dp"-->
+<!--        app:rect_color="@color/white" />-->
+
+    <TextView
+        android:id="@+id/tv_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_centerVertical="true"
+        android:text="Signature"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_marginEnd="2dp" />
+
+    <com.data.sign.views.WritingProgressBar
+        android:id="@+id/writing_pbar"
+        android:layout_toRightOf="@id/tv_progress"
+        android:layout_toLeftOf="@id/tv_name_prefix"
+        android:layout_height="30dp"
+        android:layout_width="wrap_content"
+        android:paddingRight="10dp"
+        android:layout_centerVertical="true"
+        app:height="30dp"
+        app:max="100"
+        app:radius="@dimen/textview_roundrect_diameter"
+        app:cur_progress="0"
+        app:reached_color="@color/sign_pen_green"
+        app:unreached_color="@color/white"
+        app:pb_rect_color="@color/sign_topbar_bg"
+        app:text_color="@color/white" />
+
+    <TextView
+        android:id="@+id/tv_name_prefix"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_toLeftOf="@id/tv_name"
+        android:text="Writer"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:paddingLeft="3dp"
+        android:paddingRight="5dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginEnd="2dp" />
+
+    <com.data.sign.views.RoundedTextView
+        android:id="@+id/tv_name"
+        android:layout_width="230dp"
+        android:layout_height="30dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:paddingRight="10dp"
+        android:paddingLeft="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="5dp"
+        android:layout_weight="1"
+        android:textColor="@color/black"
+        android:textSize="@dimen/sign_topbar_text_size"
+        android:gravity="center"
+        app:tv_radius="@dimen/textview_roundrect_diameter"
+        app:rect_color="@color/sign_topbar_bg" />
+
+    <!--
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:text="下一步"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/sign_topbar_text_size"/>
+    -->
+
+    <!-- 这个是显示书写的是手指还是钢笔模式-->
+<!--    <TextView-->
+<!--        android:id="@+id/tv_writing_mode"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_alignParentRight="true"-->
+<!--        android:layout_centerVertical="true"-->
+<!--        android:text="当前书写模式：笔写 "-->
+<!--        android:textColor="@android:color/white"-->
+<!--        android:textSize="@dimen/sign_topbar_text_size" />-->
+
+    <!--
+    <TextView
+        android:id="@+id/tv_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="10dp"
+        android:padding="5dp"
+        android:text="保存"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/sign_topbar_text_size"/>
+
+    <TextView
+        android:id="@+id/tv_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="下一步"
+        android:padding="5dp"
+        android:layout_marginEnd="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:textSize="@dimen/sign_topbar_text_size"
+        android:textColor="@android:color/white"/>
+    -->
+
+</RelativeLayout>

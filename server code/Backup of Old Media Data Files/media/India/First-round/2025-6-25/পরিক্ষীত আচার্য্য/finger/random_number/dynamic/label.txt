@@ -1,0 +1,12 @@
+current writer: পরিক্ষীত আচার্য্য
+country: India/First-round
+age: ৩৬
+gender: Male
+career: student
+education level: Bachelor
+right-handed: true
+current generated number: ১৫১৪৪১৭১৭৭
+current generated number: ৪৩৪৮৮৪১৩৪০
+current generated number: ৯০২১২৫৬২২০
+current generated number: ২৫৪২৬৩৬৮৮৬
+current generated number: ৮৬৪৫২৫০২৫১

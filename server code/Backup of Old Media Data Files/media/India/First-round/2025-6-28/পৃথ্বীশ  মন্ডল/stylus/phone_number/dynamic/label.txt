@@ -1,0 +1,8 @@
+current writer: পৃথ্বীশ  মন্ডল
+country: India/First-round
+age: 19
+gender: Male
+career: Student 
+education level: Bachelor
+right-handed: true
+current phone number: ৯৮৮৩৯১৬৫৬০

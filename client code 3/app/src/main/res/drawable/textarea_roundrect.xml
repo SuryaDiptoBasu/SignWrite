@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#ECECEC"/> <!-- 设置透明背景色 -->
+
+    <stroke android:width="2dp" android:color="@color/black"/>  <!-- 设置一个黑色边框 -->
+    <corners
+        android:bottomLeftRadius="8dp"
+        android:bottomRightRadius="8dp"
+        android:topLeftRadius="8dp"
+        android:topRightRadius="8dp" /><!-- 四个圆角 -->
+    <padding
+        android:bottom="@dimen/textview_roundrect_padding"
+        android:left="@dimen/textview_roundrect_padding"
+        android:top="@dimen/textview_roundrect_padding"
+        android:right="@dimen/textview_roundrect_padding"/> <!-- 设置一下下边距，空间大一点 -->
+
+</shape>

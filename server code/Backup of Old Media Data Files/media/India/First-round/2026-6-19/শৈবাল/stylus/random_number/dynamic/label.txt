@@ -1,0 +1,17 @@
+current writer: শৈবাল
+country: India/First-round
+age: ৩২
+gender: Male
+career: student 
+education level: Bachelor
+right-handed: true
+current generated number: ১৭৪৩৫২৫৫৭২
+current generated number: ৯৩৭০২৬৭০২১
+current generated number: ৪০১৭৭৩৪১৪৭
+current generated number: ৬১৭৫৬৩১৩১৭
+current generated number: ৬৩৭০১৭৫০৭৪
+current generated number: ০৭৪৩০৪৩৩৩৩
+current generated number: ০৪৭৩৮৬৪২৫০
+current generated number: ৯৪৫৭২২৭৭৭৩
+current generated number: ৮২৭৫৬৬২৫০৫
+current generated number: ৫৩৬৫৮৩৭০৪৪

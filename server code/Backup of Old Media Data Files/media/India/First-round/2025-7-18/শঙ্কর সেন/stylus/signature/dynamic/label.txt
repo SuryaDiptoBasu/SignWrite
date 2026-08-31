@@ -1,0 +1,8 @@
+current writer: শঙ্কর সেন
+password: 12345
+country: India/First-round
+age: ৫৬
+gender: Male
+career: senior assistant
+education level: Bachelor
+right-handed: true

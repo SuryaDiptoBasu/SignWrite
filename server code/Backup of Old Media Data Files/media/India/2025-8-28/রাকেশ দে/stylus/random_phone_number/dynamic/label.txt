@@ -1,0 +1,7 @@
+current writer: রাকেশ দে
+country: India
+age: 
+gender: 
+career: 
+education level: 
+right-handed: true

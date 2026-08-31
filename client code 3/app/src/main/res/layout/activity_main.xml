@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    tools:context="com.data.sign.activity.MainActivity">
+
+    <com.data.sign.views.BlurOverlayView
+        android:id="@+id/blurOverlayView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ImageView
+        android:id="@+id/bg_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline"
+        app:layout_constraintWidth_percent="0.48" />
+<!--    android:src="@drawable/bg"-->
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:elevation="50dp"
+        app:cardCornerRadius="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline"
+        app:cardBackgroundColor="#F0FFFFFF"
+        android:layout_gravity="center"
+        app:cardElevation="0dp"
+        app:layout_constraintWidth_percent="0.4"
+        app:layout_constraintHeight_percent="0.85" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:gravity="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:elevation="50dp"
+                android:layout_marginTop="10dp" >
+
+                <EditText
+                    android:id="@+id/current_user_name"
+                    android:layout_width="300dp"
+                    android:layout_height="50dp"
+                    android:hint="Name/নাম"
+                    android:textSize="20dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@null"
+                    app:layout_constraintBottom_toTopOf="@+id/ed_age"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:elevation="50dp"
+                android:layout_marginTop="20dp" >
+
+                <EditText
+                    android:id="@+id/ed_age"
+                    android:layout_width="300dp"
+                    android:layout_height="50dp"
+                    android:hint="Age/বয়স"
+                    android:textSize="20dp"
+                    android:layout_gravity="center_horizontal"
+                    app:layout_constraintBottom_toTopOf="@id/ed_career"
+                    android:background="@null"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:elevation="50dp"
+                android:layout_marginTop="20dp" >
+
+                <EditText
+                    android:id="@+id/ed_career"
+                    android:layout_width="300dp"
+                    android:layout_height="50dp"
+                    android:hint="Career/পেশা"
+                    android:textSize="20dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@null"
+                    app:layout_constraintBottom_toTopOf="@id/spinner_gender"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:elevation="50dp"
+                android:layout_marginTop="20dp" >
+
+                <EditText
+                    android:id="@+id/ed_password"
+                    android:layout_width="300dp"
+                    android:layout_height="70dp"
+                    android:hint="Password\n(গুপ্তমন্ত্র)"
+                    android:textSize="20dp"
+                    android:layout_gravity="center_horizontal"
+                    app:layout_constraintBottom_toTopOf="@id/ed_career"
+                    android:background="@null"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:id="@+id/lay_gender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/lay_country">
+
+                <TextView
+                    android:id="@+id/tv_gender"
+                    android:layout_width="140dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:textSize="17sp"
+                    android:textColor="@color/sign_pen_blue"
+                    android:text="Gender/লিঙ্গ"/>
+
+                <Spinner
+                    android:id="@+id/spinner_gender"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_country"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/lay_hand" >
+
+                <TextView
+                    android:id="@+id/tv_country"
+                    android:layout_width="140dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:textSize="17sp"
+                    android:textColor="@color/sign_pen_blue"
+                    android:text="Country/দেশ"/>
+
+                <Spinner
+                    android:id="@+id/spinner_country"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_hand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/lay_edu" >
+
+                <TextView
+                    android:id="@+id/tv_hand"
+                    android:layout_width="140dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:textSize="17sp"
+                    android:textColor="@color/sign_pen_blue"
+                    android:text="Hand/হাত"/>
+
+                <Spinner
+                    android:id="@+id/spinner_hand"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_edu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/btn_begin">
+
+                <TextView
+                    android:id="@+id/tv_education"
+                    android:layout_width="140dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:textSize="17sp"
+                    android:textColor="@color/sign_pen_blue"
+                    android:text="Education/শিক্ষা"/>
+
+                <Spinner
+                    android:id="@+id/spinner_education"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                    android:id="@+id/lay_privacy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/tv_privacy"
+                    android:layout_width="140dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:textSize="17sp"
+                    android:textColor="@color/sign_pen_blue"
+                    android:text="Privacy Consent/গোপনীয়তা সম্মতি" />
+
+                <Spinner
+                    android:id="@+id/spinner_privacy"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/btn_begin"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:textSize="20dp"
+                android:text="Begin/শুরু"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                android:onClick="onSign"
+                android:textColor="#efffffff"
+                android:background="@drawable/gradient_button"
+                android:gravity="center" />
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+current writer: শৈবাল
+country: India
+age: 
+gender: 
+career: 
+education level: 
+right-handed: true

@@ -1,0 +1,12 @@
+current writer: কুণাল বিশ্বাস
+country: India/First-round
+age: ২৮
+gender: Male
+career: student
+education level: Bachelor
+right-handed: true
+current generated number: ৬৭৭৭০৩১৫৭৬
+current generated number: ২৮৪৮৬৩০২৭৭
+current generated number: ২২৫৮৩৪০১৪৭
+current generated number: ৫২৩২২৪৮২৫০
+current generated number: ৭৩৮৬০৩৭১১৬

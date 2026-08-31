@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- GradientDrawable 设置渐变颜色 -->
+    <!-- 渐变起始颜色 -->
+    <!-- 渐变结束颜色 -->
+<!--    <gradient-->
+<!--        android:startColor="#32D50E"-->
+<!--        android:centerColor="#BDCB00"-->
+<!--        android:endColor="#FFC300"-->
+<!--        android:angle="45" />-->
+    <gradient
+        android:startColor="#C3000000"
+        android:centerColor="@color/sign_border_gray"
+        android:endColor="#857E7D7C"
+        android:angle="45" />
+
+    <!-- 圆角半径 -->
+    <corners android:radius="32dp" />
+
+<!--    &lt;!&ndash; 按钮边框 &ndash;&gt;-->
+<!--    <stroke-->
+<!--        android:width="2dp"-->
+<!--        android:color="#000000" />-->
+
+</shape>

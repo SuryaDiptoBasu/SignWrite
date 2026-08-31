@@ -1,0 +1,12 @@
+current writer:  সুরজিৎ মুখার্জী
+country: India/First-round
+age: ২৪
+gender: Male
+career:  student 
+education level: Bachelor
+right-handed: true
+current generated number: ০৮০০০৬৩৫৫২
+current generated number: ২৩০৩৭৩৬৩৬৫
+current generated number: ৫২৫২৮৭০৪১২
+current generated number: ৫৮২৪২৭৫৪৮৩
+current generated number: ৮৪০৪৬৩৬৩১০

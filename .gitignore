@@ -1,0 +1,24 @@
+# Workspace/editor noise
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Android app local config and generated output
+client code 3/local.properties
+client code 3/.idea/
+client code 3/**/build/
+client code 3/**/*.iml
+client code 3/.gradle/
+client code 3/app/build/
+client code 3/build/
+
+# Django runtime data and local environment
+server code/.venv/
+server code/db.sqlite3
+server code/media/
+server code/**/__pycache__/
+server code/*.pyc
+
+# Optional: keep backups out of source control
+# server code/Backup of Old Media Data Files/

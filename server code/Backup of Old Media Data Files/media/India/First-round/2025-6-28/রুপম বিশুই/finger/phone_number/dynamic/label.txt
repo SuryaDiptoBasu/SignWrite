@@ -1,0 +1,8 @@
+current writer: রুপম বিশুই
+country: India/First-round
+age: 22
+gender: Male
+career: student 
+education level: Bachelor
+right-handed: true
+current phone number: ৭৫৮৫০১৪১৪০

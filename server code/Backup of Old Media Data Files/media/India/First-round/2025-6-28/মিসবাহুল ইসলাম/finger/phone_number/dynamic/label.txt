@@ -1,0 +1,8 @@
+current writer: মিসবাহুল ইসলাম
+country: India/First-round
+age: 23
+gender: Male
+career: student
+education level: Bachelor
+right-handed: true
+current phone number: ৯৮৮৩১৫৫৬৭১

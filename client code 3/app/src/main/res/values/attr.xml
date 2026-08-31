@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="pbar">
+        <attr name="reached_color" format="color" />
+        <attr name="unreached_color" format="color" />
+        <attr name="pb_rect_color" format="color" />
+        <attr name="text_color" format="color" />
+        <attr name="radius" format="dimension" />
+        <attr name="height" format="dimension"/>
+        <attr name="max" format="integer" />
+        <attr name="cur_progress" format="integer" />
+        <attr name="suffix" format="string" />
+        <attr name="prefix" format="string" />
+        <attr name="text_visibility" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="RoundedTextView">
+        <attr name="rect_color" format="color"/>
+        <attr name="tv_radius" format="dimension"/>
+    </declare-styleable>
+
+
+</resources>
+

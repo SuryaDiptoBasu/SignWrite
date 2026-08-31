@@ -1,0 +1,17 @@
+current writer: রুপম বিশুই
+country: India/First-round
+age: 22
+gender: Male
+career: student 
+education level: Bachelor
+right-handed: true
+current generated number: ৭৮৫৩৪০২৫৩৬
+current generated number: ৭৩২১১৭৬৩২৭
+current generated number: ৯৭৬৪১৫৫০৭১
+current generated number: ০৪৬৩৫৫৭৫৮০
+current generated number: ১০৬৬০৪১৭৫৫
+current generated number: ৯৫০৭২৭৩২২৩
+current generated number: ৩৩৬৩৬০০৬৪০
+current generated number: ০৫৮৮৮৪৪৩০৭
+current generated number: ৪৮৪৫০৮৬০৮১
+current generated number: ৭৩২৬৫৫৪৮৫৭

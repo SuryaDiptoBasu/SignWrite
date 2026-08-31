@@ -1,0 +1,7 @@
+current writer: কুণাল বিশ্বাস
+country: India
+age: 
+gender: 
+career: 
+education level: 
+right-handed: true

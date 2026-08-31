@@ -1,0 +1,17 @@
+current writer: শঙ্কর সেন
+country: India/First-round
+age: ৫৬
+gender: Male
+career: senior assistant
+education level: Bachelor
+right-handed: true
+current generated number: ২৭৩১৩১২৫০২
+current generated number: ০৫৫৬৫০৩৬২২
+current generated number: ১৭৩৪৩৮৬৩২৩
+current generated number: ৩২৬৬৩০০১৫২
+current generated number: ০৭৩৮৫৬০১৫৫
+current generated number: ১৩৪৩১৩৮৩৮৭
+current generated number: ১৪০৭০৬২২২২
+current generated number: ৬৪৭৪৫৫৫৫৫৫
+current generated number: ৩৪৪১৫২২২৫৭
+current generated number: ০৩৮০৬০৮৬৪৬

@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">SignWrite</string>
+
+    <string-array name="spinner_hand_items">
+        <item>Right/ডান</item>
+        <item>Left/বাম</item>
+    </string-array>
+
+    <string-array name="spinner_country_items">
+        <item>Australia</item>
+        <item>China</item>
+        <item>India</item>
+        <item>England</item>
+        <item>Japan</item>
+        <item>Spain</item>
+    </string-array>
+
+    <string-array name="spinner_gender_items">
+        <item>Male/পুরুষ</item>
+        <item>Female/মহিলা</item>
+    </string-array>
+
+    <string-array name="spinner_edu_items">
+        <item>Bachelor/স্নাতক</item>
+        <item>Primary/প্রাথমিক</item>
+        <item>Junior/কনিষ্ঠ</item>
+        <item>Senior/জ্যেষ্ঠ</item>
+        <item>Master/মাস্টার</item>
+        <item>Doctoral/ডক্টরেট</item>
+        <item>PostDoctoral/পোস্টডক্টরাল</item>
+    </string-array>
+
+    <string-array name="spinner_privacy_items">
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+
+</resources>

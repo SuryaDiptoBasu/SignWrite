@@ -1,0 +1,12 @@
+current writer: রাকেশ দে
+country: India/First-round
+age: ২৭
+gender: Male
+career: Student 
+education level: Bachelor
+right-handed: true
+current generated number: ৮৪৩৪৭৪৭৪০৪
+current generated number: ৮৪৪০০৪৫১২২
+current generated number: ৬৮৪২৮৫৭৬৬০
+current generated number: ২১৬২৮২০৩২৭
+current generated number: ৩৮৮০২৫৬৮৫৬

@@ -1,0 +1,7 @@
+current writer: শঙ্কর সেন
+country: India
+age: 
+gender: 
+career: 
+education level: 
+right-handed: true
