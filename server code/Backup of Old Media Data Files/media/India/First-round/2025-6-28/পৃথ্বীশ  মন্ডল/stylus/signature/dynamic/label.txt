@@ -1,8 +1,0 @@
-current writer: পৃথ্বীশ  মন্ডল
-password: 12345
-country: India/First-round
-age: 19
-gender: Male
-career: Student 
-education level: Bachelor
-right-handed: true

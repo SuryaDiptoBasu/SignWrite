@@ -1,8 +1,0 @@
-current writer: রাকেশ দে
-password: 12345
-country: India/First-round
-age: 27
-gender: Male
-career: Student 
-education level: Bachelor
-right-handed: true
