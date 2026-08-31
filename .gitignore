@@ -21,4 +21,4 @@ server code/**/__pycache__/
 server code/*.pyc
 
 # Optional: keep backups out of source control
-# server code/Backup of Old Media Data Files/
+server code/Backup of Old Media Data Files/
