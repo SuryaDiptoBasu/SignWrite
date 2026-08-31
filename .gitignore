@@ -16,7 +16,10 @@ client code 3/build/
 # Django runtime data and local environment
 server code/.venv/
 server code/db.sqlite3
-server code/media/
+server code/media/*
+!server code/media/India/
+server code/media/India/*
+!server code/media/India/.gitignore
 server code/**/__pycache__/
 server code/*.pyc
 
